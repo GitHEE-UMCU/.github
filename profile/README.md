@@ -1,4 +1,4 @@
-# GitHEE-UMCU
+# HEE's Github Repositories
 
 Research code and tools from the Health Economics group at UMCU.
 
